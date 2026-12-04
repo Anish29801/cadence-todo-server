@@ -8,8 +8,7 @@
     "build": "tsc",
     "start": "node dist/server.js",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run",
-    "test:watch": "vitest"
+    "test": "tsx --test src/__tests__/todo-api.test.ts"
   },
   "dependencies": {
     "cors": "^2.8.5",
@@ -26,8 +25,7 @@
     "@types/supertest": "^6.0.3",
     "supertest": "^7.1.0",
     "tsx": "^4.19.3",
-    "typescript": "^5.8.2",
-    "vitest": "^3.1.1"
+    "typescript": "^5.8.2"
   },
   "engines": {
     "node": ">=20.0.0"
